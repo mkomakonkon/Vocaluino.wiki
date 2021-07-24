@@ -4,7 +4,7 @@ USB-MIDI I/F for Roland/Amdek CMU-800 by Arduino (cmu800midi)
 https://github.com/NibblesLab/cmu800midi  
 
 ### ベンド設定　(=INT(音階*8192/12))
-初期設定忘れずに
+初期設定忘れずに  
 0001:01:000 コントロール RPN MSB(101) 0  
 0001:01:008 コントロール RPN LSB(100) 0  
 0001:01:016 コントロール データエントリー MSB(6) 12 ← 1オクターブの場合12  
