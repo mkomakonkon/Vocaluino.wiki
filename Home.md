@@ -3,7 +3,7 @@
 USB-MIDI I/F for Roland/Amdek CMU-800 by Arduino (cmu800midi)
 https://github.com/NibblesLab/cmu800midi  
 
-### ベンド設定
+### ベンド設定　(=INT(音階*8192/12))
 | 音階 | 設定値(-) | 設定値(+) |
 | --- | --- | --- |
 | １ | -683 | 683 |
